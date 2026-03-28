@@ -1,0 +1,14 @@
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  images: {
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: 'placedog.net',
+      },
+    ],
+  },
+  transpilePackages: ['three'],
+}
+
+module.exports = nextConfig
