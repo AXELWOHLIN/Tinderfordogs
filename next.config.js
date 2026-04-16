@@ -2,13 +2,9 @@
 const nextConfig = {
   images: {
     remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: 'placedog.net',
-      },
+      { protocol: 'https', hostname: 'images.unsplash.com' },
     ],
   },
-  transpilePackages: ['three'],
 }
 
 module.exports = nextConfig
